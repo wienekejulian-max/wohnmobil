@@ -25,7 +25,7 @@ Wenn ein Punkt fertig ist: Seite anlegen, auf der Startseite und in der Navigati
 - [x] Übersichtsseite „Wohnmobil richtig beladen“ (/ratgeber/wohnmobil-beladen/)
 - [ ] Wie schwer ist mein Wohnmobil wirklich?
 - [ ] Auflasten oder ablasten? (Führerschein, Maut, Steuer, Tempolimit)
-- [ ] Höhe richtig messen (Dachbox, Klimaanlage, Solar; wichtig für Frankreich)
+- [x] Höhe richtig messen (/ratgeber/wohnmobil-hoehe-messen/)
 
 ### Wohnmobil mieten
 - [x] Übersichtsseite „Wohnmobil mieten“ (/ratgeber/wohnmobil-mieten/)
